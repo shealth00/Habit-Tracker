@@ -1,0 +1,6 @@
+{
+  "name": "Aura - AI Habit & Mood Coach",
+  "description": "An aesthetic, personalized daily habit tracker, mood logger, and AI-powered mindset companion designed like a high-end iOS App Store feature.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
